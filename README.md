@@ -18,10 +18,11 @@ The lab focuses on networking, security, high availability, and validation using
 - **Security Group (RDS-SecurityGroup):** Allows inbound SQL Server traffic on port 1433.
 - **Amazon RDS:** Microsoft SQL Server Express instance (Free Tier).
 
-<figure>
+<p align="center">
   <img src="https://github.com/JuanH-Dv/aws-rds-lab/blob/main/screenshots/LabRDSFinalArch.png?raw=true">
-  <figcaption style="text-align: center;">Application Architecture </figcaption>
-</figure>
+  <br>
+  Application Architecture
+</p>
 
 ## Bussiness Use Case
 
@@ -42,10 +43,11 @@ This project simulates the **initial database setup** for such an environment.
 
 1. Created a **Security Group** allowing inbound TCP traffic on port 1433.
 
-<figure>
+<p align="center">
   <img src="https://github.com/JuanH-Dv/aws-rds-lab/blob/main/screenshots/RDS_Security_Group.png?raw=true">
-  <figcaption style="text-align: center;">RDS Security Group</figcaption>
-</figure>
+  <br>
+  RDS Security Group
+</p>
 
 2. Created an **RDS Subnet Group** with two subnets in separate AZs.
 3. Launched an **Amazon RDS SQL Server Express instance**:
@@ -53,10 +55,11 @@ This project simulates the **initial database setup** for such an environment.
    - Public access: Enabled
    - Attached Security Group and Subnet Group
 
-<figure>
+<p align="center">
   <img src="https://github.com/JuanH-Dv/aws-rds-lab/blob/main/screenshots/RDS_Instance.png?raw=true">
-  <figcaption style="text-align: center;">RDS Instance Creation</figcaption>
-</figure>
+  <br>
+  RDS Instance Creation
+</p>
 
 ## Validation & Testing with SSMS
 
@@ -96,10 +99,11 @@ GO
 
 The table definition confirms the ability to create schemas with primary keys and Unicode-capable text fields on the managed SQL Server engine.
 
-<figure>
+<p align="center">
   <img src="https://github.com/JuanH-Dv/aws-rds-lab/blob/main/screenshots/SSMS_Table_Creation_.png?raw=true">
-  <figcaption style="text-align: center;">DB Table Creation</figcaption>
-</figure>
+  <br>
+  DB Table Creation
+</p>
 
 ### 5. Insert Test Data
 
@@ -136,10 +140,11 @@ SET Email = 'c.ramirez@example.com'
 WHERE CustomerID = 2;
 ```
 
-<figure>
+<p align="center">
   <img src="https://github.com/JuanH-Dv/aws-rds-lab/blob/main/screenshots/SSMS_Query_3.png?raw=true">
-  <figcaption style="text-align: center;">Query to update a db record</figcaption>
-</figure>
+  <br>
+  Query to update a db record
+</p>
 
 These queries verified that:
 
@@ -147,7 +152,7 @@ These queries verified that:
 - Filtering by `CustomerID` worked as expected.
 - Update operations correctly modified the targeted row, confirming end-to-end CRUD capabilities against the managed database.
 
-## Key Learnings
+## Outcomes
 
 - Gained practical experience configuring **Amazon RDS for SQL Server** within an existing VPC, including subnet groups and security groups.
 - Practiced balancing **accessibility vs. security** by exposing the database publicly for learning purposes while understanding network and firewall implications.
